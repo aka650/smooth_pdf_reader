@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">pdfReader</string>
+    <string name="splash_title_1">Photo to PDF</string>
+    <string name="splash_title_2">Scanner</string>
+    <string name="splash_subtitle">Scan, Save &amp; Share\nany Document</string>
+
+    <!-- Home Page Strings -->
+    <string name="good_morning">Good Morning 👋</string>
+    <string name="good_afternoon">Good Afternoon ☀️</string>
+    <string name="good_evening">Good Evening 🌙</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="scan_document">Scan Document</string>
+    <string name="any_document_to_pdf">Any document to PDF</string>
+
+    <string name="quick_actions">Quick Actions</string>
+    <string name="action_scan">Scan\nDocument</string>
+    <string name="action_gallery">Gallery\nto PDF</string>
+    <string name="action_mypdfs">My PDFs</string>
+    <string name="action_share">Share App</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_pdf_to_image">PDF to\nImage</string>
+
+    <string name="recent_pdfs">Recent PDFs</string>
+    <string name="see_all">See All</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_mypdfs">My PDFs</string>
+    <string name="nav_templates">Templates</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- PDF Management -->
+    <string name="delete_pdf_title">Delete PDF?</string>
+    <string name="delete_pdf_message">Are you sure you want to permanently delete this file?</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="rename_pdf">Rename PDF</string>
+    <string name="new_name">New name</string>
+    <string name="rename">Rename</string>
+
+    <!-- Image Editor -->
+    <string name="edit_image">Edit Image</string>
+    <string name="done">Done</string>
+    <string name="save_all_pdf">SAVE ALL</string>
+    <string name="rotate">Rotate</string>
+    <string name="crop">Crop</string>
+    <string name="filter_original">Original</string>
+    <string name="filter_magic">Magic</string>
+    <string name="filter_bright">Bright</string>
+    <string name="filter_bw">B&amp;W</string>
+    <string name="filter_gray">Gray</string>
+
+    <!-- Settings Enhancements -->
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="privacy_policy_text">
+        &lt;b&gt;Privacy Policy for Photo to PDF Scanner&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;
+        This Privacy Policy describes how your personal information is collected, used, and shared when you use our mobile application.&lt;br/&gt;&lt;br/&gt;
+        &lt;b&gt;1. Information Collection&lt;/b&gt;&lt;br/&gt;
+        We do not collect any personal data. All documents you scan are processed locally on your device. We do not have access to your camera, photos, or documents unless you explicitly choose to scan them or convert them.&lt;br/&gt;&lt;br/&gt;
+        &lt;b&gt;2. Local Storage&lt;/b&gt;&lt;br/&gt;
+        Scanned documents and PDFs are stored locally on your device in your chosen folder. We do not upload your files to any cloud or server.&lt;br/&gt;&lt;br/&gt;
+        &lt;b&gt;3. Permissions&lt;/b&gt;&lt;br/&gt;
+        - &lt;b&gt;Camera:&lt;/b&gt; Used to scan physical documents.&lt;br/&gt;
+        - &lt;b&gt;Storage:&lt;/b&gt; Used to save and retrieve your PDF files.&lt;br/&gt;&lt;br/&gt;
+        &lt;b&gt;4. Changes to Policy&lt;/b&gt;&lt;br/&gt;
+        We may update this policy from time to time. We encourage users to check this page for any changes.&lt;br/&gt;&lt;br/&gt;
+        &lt;b&gt;5. Contact Us&lt;/b&gt;&lt;br/&gt;
+        If you have any questions, please contact us at support@example.com.
+    </string>
+
+    <!-- Admin Dashboard -->
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="total_users">Total Users</string>
+    <string name="scans_today">Scans Today</string>
+    <string name="active_now">Active Now</string>
+    <string name="engagement_rate">Engagement Rate</string>
+    <string name="magic_enhance">Manual Edit Mode</string>
+
+    <!-- Subscription -->
+    <string name="choose_plan">Choose Your Plan</string>
+    <string name="free_trial_title">Free Trial</string>
+    <string name="free_trial_desc">Rate us 5 stars on Play Store to unlock free trial</string>
+    <string name="pro_plan_title">Pro Plan</string>
+    <string name="pro_plan_desc">No Ads, Unlimited Scans, High Quality</string>
+    <string name="monthly_plan">Monthly - ₹99</string>
+    <string name="yearly_plan">Yearly - ₹1999</string>
+    <string name="continue_to_app">Continue to App</string>
+
+    <!-- Network Error Strings -->
+    <string name="network_required_title">Network Connection Required</string>
+    <string name="network_required_msg">Mobile Data or Wi-Fi connection is required to use pdfReader. Please turn on internet and try again.</string>
+    <string name="btn_retry">Try Again</string>
+
+    <!-- Admin Controls & Support Requests -->
+    <string name="admin_premium_controls">Premium &amp; Ad Controls</string>
+    <string name="admin_pro_toggle">Enable Pro / Premium Mode</string>
+    <string name="admin_ads_toggle">Enable AdMob Ads</string>
+    <string name="user_requirements_title">User Requirements &amp; Queries</string>
+    <string name="submit_requirement">Submit Requirement / Support</string>
+    <string name="status_open">Open</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_resolved">Resolved</string>
+    <string name="add_sample_requirement">+ Add Test Requirement</string>
+</resources>

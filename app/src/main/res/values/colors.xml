@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Splash Screen Colors -->
+    <color name="splash_bg_top">#000000</color>
+    <color name="splash_bg_bottom">#000000</color>
+
+    <!-- Neon Colors -->
+    <color name="neon_red">#FF0000</color>
+    <color name="neon_red_glow">#CCFF0000</color>
+    <color name="splash_text_main">#FFFFFF</color>
+    <color name="splash_text_accent">#7C69FF</color>
+    <color name="progress_bg">#1A2544</color>
+    <color name="progress_fill">#7C69FF</color>
+
+    <!-- Home Page Colors -->
+    <color name="home_bg">#F5F7FB</color>
+    <color name="header_bg">#02081E</color>
+    <color name="banner_blue_start">#3B64FF</color>
+    <color name="banner_blue_end">#2EACFF</color>
+
+    <color name="text_primary">#1D2126</color>
+    <color name="text_secondary">#7A869A</color>
+
+    <!-- Action Icons -->
+    <color name="icon_bg_scan">#6064FF</color>
+    <color name="icon_bg_gallery">#14C871</color>
+    <color name="icon_bg_mypdfs">#FF9F1A</color>
+    <color name="icon_bg_share">#3B82F6</color>
+    <color name="icon_bg_share_alt">#EF4444</color>
+    <color name="icon_bg_settings">#64748B</color>
+    <color name="icon_bg_photo_scanner">#D946EF</color>
+
+    <color name="bottom_nav_bg">#FFFFFF</color>
+    <color name="bottom_nav_active">#3B64FF</color>
+    <color name="bottom_nav_inactive">#7A869A</color>
+</resources>

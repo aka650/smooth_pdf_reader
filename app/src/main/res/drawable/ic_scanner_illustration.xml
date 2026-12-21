@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Scanner Base -->
+    <path
+        android:pathData="M40,140 L160,140 L175,160 L25,160 Z"
+        android:fillColor="#2A3A7C"/>
+    <path
+        android:pathData="M25,160 L175,160 L170,175 L30,175 Z"
+        android:fillColor="#1E2A5E"/>
+
+    <!-- Scanning Light/Glow -->
+    <path
+        android:pathData="M40,140 L160,140 L150,110 L50,110 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endColor="#007C69FF"
+                android:startColor="#667C69FF"
+                android:type="linear"
+                android:startX="100"
+                android:startY="140"
+                android:endX="100"
+                android:endY="110"/>
+        </aapt:attr>
+    </path>
+
+    <!-- Documents Stack -->
+    <path
+        android:pathData="M85,50 L135,50 L135,110 L85,110 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M75,60 L125,60 L125,120 L75,120 Z"
+        android:fillColor="#E0E0E0"/>
+    <path
+        android:pathData="M65,70 L115,70 L115,130 L65,130 Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Red PDF Badge -->
+    <path
+        android:pathData="M110,100 L140,100 L140,130 L110,130 Z"
+        android:fillColor="#FF4B4B"/>
+</vector>

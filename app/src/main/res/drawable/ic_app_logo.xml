@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Professional Red Background -->
+    <path
+        android:pathData="M20,10 L80,10 C85.5,10 90,14.5 90,20 L90,80 C90,85.5 85.5,90 80,90 L20,90 C14.5,90 10,85.5 10,80 L10,20 C10,14.5 14.5,10 20,10 Z"
+        android:fillColor="#E53935" />
+
+    <!-- White Document Icon -->
+    <path
+        android:pathData="M30,25 L60,25 L70,35 L70,75 L30,75 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Folded Corner -->
+    <path
+        android:pathData="M60,25 L70,35 L60,35 Z"
+        android:fillColor="#D32F2F" />
+
+    <!-- PDF Text -->
+    <!-- P -->
+    <path
+        android:pathData="M38,45 L44,45 C46,45 46,49 44,49 L40.5,49 L40,55 M40,45 L40,55"
+        android:strokeWidth="2.5"
+        android:strokeColor="#E53935"
+        android:strokeLineCap="round" />
+    <!-- D -->
+    <path
+        android:pathData="M48,45 L52,45 C56,45 56,55 52,55 L48,55 L48,45"
+        android:strokeWidth="2.5"
+        android:strokeColor="#E53935"
+        android:strokeLineCap="round" />
+    <!-- F -->
+    <path
+        android:pathData="M60,45 L66,45 M60,50 L64,50 M60,45 L60,55"
+        android:strokeWidth="2.5"
+        android:strokeColor="#E53935"
+        android:strokeLineCap="round" />
+
+</vector>
